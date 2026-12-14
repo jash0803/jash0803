@@ -1,12 +1,20 @@
-## About Me:
-It started with a curiosity about how machines learn, and turned into a deep obsession with building AI systems that actually work in production.
-During my four years at Dhirubhai Ambani University, I went from studying machine learning fundamentals to leading the AI Club and teaching the ML course as an Undergraduate Teaching Assistant. Along the way, I realized that the most interesting problems were not in the classroom but at the intersection of research and real-world deployment.
+## Hi, I'm Jash
 
-That curiosity took me to Substance AI, where I built a LangGraph multi-agent underwriting system from the ground up that cut processing time from 5 days to under 5 minutes. Then at Binocs Labs, I went deeper into the internals of LLM systems, designing production RAG pipelines and agentic workflows. When I hit a wall debugging LLM traces, I did not just fix it for myself. I contributed the fix to Arize Phoenix (9.5k+ stars) and OpenInference (950+ stars), shipping support for OpenAI Responses API, Anthropic streaming instrumentation, and end-to-end OpenTelemetry tracing.
+I'm a Machine Learning Engineer at FactSet in Hyderabad. I work on LLM evaluation, retrieval and agent observability, and one question drives most of it: **how do we know when a model has genuinely improved?**
 
-On the research side, I co-authored a paper under review at ACL 2026 on evaluating whether LLMs can truly generate epistemically meaningful hypotheses, not just fluent ones.
+**Now**
+- Maintaining a production NER API that processes 10M+ text chunks a day
+- Building fixed income agents for municipal bond ladders and portfolio risk
+- Researching whether LLMs can tell a new research question from an incremental one
 
-I am now looking for full-time AI Engineer roles where I can keep building systems that are not just intelligent but observable, reliable, and impactful at scale. If that resonates with you, let us connect.
+**Open source**
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix): fixed Anthropic streaming ([#11286](https://github.com/Arize-ai/phoenix/pull/11286)), updated Gemini models ([#11381](https://github.com/Arize-ai/phoenix/pull/11381)), co-authored OpenAI Responses API support ([#11336](https://github.com/Arize-ai/phoenix/pull/11336))
+- [OpenInference](https://github.com/Arize-ai/openinference): added tracing for Anthropic's `messages.parse()` ([#2694](https://github.com/Arize-ai/openinference/pull/2694))
+
+**Things I've built**
+- [HackerRank Orchestrate Evaluator](https://github.com/jash0803/hackerrank-orchestrate-evaluator): AI judges that score your hackathon submission before you submit
+- [Underwrite OS](https://github.com/jash0803/underwrite-os): open-source, multi-agent insurance underwriting
+- [Financial Asset Recommendation](https://github.com/jash0803/financial-asset-recommendation): hybrid recommender with cold-start handling
 
 
 ## Socials:
